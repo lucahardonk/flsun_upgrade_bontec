@@ -12,7 +12,7 @@ A modification of my FLSUN delta 3D printer from a Bowden setup to a Bontec dire
 
 ## 📚 Contents
 
-- [Purpose](#purpose)
+- [Project Description](#project-description)
 - [How it works](#operation)
 - [Technology and engineering decisions](#technology)
 - [File guide](#files)
@@ -21,7 +21,7 @@ A modification of my FLSUN delta 3D printer from a Bowden setup to a Bontec dire
 - [Authors and contributions](#authors)
 - [Future work](#future)
 
-<a id="purpose"></a>
+<a id="project-description"></a>
 ## 🎯 Project Description
 
 My FLSUN delta printer originally used a **Bowden** extruder. The motor sits on the frame and pushes filament through a long tube to the hot end, and that long, springy filament path makes retractions and fine details imprecise.
